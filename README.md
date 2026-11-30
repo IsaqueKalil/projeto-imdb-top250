@@ -11,14 +11,14 @@ Análise agregada da lista completa com filtros por década e classificação in
 - **KPIs Principais:** ROI médio (1,9x), Nota Média IMDb (8,3), Bilheteria Total (\$59,68 Bi) e Orçamento Médio (\$134,21 Mi).
 - **Distribuição:** Volume de filmes por gênero, classificação indicativa (MPAA), mapa de países de origem e ranking Top 10 por nota do público.
 
-![Visão Geral do Dashboard](visao_geral.png)
+![Visão Geral do Dashboard](visao_geral.jpg)
 
 ### 2. Ficha Técnica por Filme (Detalhamento Individual)
 Raio-X dinâmico ao selecionar qualquer título da lista (ex.: *12 Years a Slave*):
 - **Métricas do Título:** ROI individual, Nota IMDb, Metascore (crítica), Bilheteria e Orçamento.
 - **Informações e Premiações:** Pôster dinâmico, sinopse, gêneros, país de origem e um bloco condicional em DAX que exibe a estatueta dourada e o total de Oscars conquistados apenas quando o filme possui vitórias registradas.
 
-![Ficha Técnica por Filme](ficha_filme.png)
+![Ficha Técnica por Filme](ficha_filme.jpg)
 
 ---
 
@@ -55,6 +55,6 @@ Toda a camada de preparação foi estruturada no banco antes da ingestão no Pow
 ├── criando a tabela oscars.sql    # Script DDL/DML da tabela de vitórias no Oscar
 ├── Projeto-Imdb.sql               # Script de criação das views tratadas
 ├── estatueta oscar arrumada.png   # Ativo visual utilizado na medida dinâmica
-├── visao_geral.png                # Captura de tela da página 1
-├── ficha_filme.png                # Captura de tela da página 2
+├── visao_geral.jpg                # Captura de tela da página 1
+├── ficha_filme.jpg                # Captura de tela da página 2
 └── README.md                      # Documentação do projeto
